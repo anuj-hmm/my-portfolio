@@ -546,7 +546,7 @@ export default function App() {
               <div className="mt-6 flex flex-wrap gap-3">
                 <a
                   className="rounded-xl bg-linear-to-r from-orange-500 to-red-600 px-4 py-2 text-sm font-medium text-white hover:opacity-90"
-                  href="https://drive.google.com/file/d/1pFSv99dCL-U29MPkAG7xKiCuQJHysFFS/view?usp=drivesdk"
+                  href="https://drive.google.com/file/d/17m13LV2KxC-sMAa_1zVb5780a4OmWccm/view?usp=drivesdk"
                 >
                   Download Resume
                 </a>
